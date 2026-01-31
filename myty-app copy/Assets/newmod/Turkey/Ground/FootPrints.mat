@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FootPrints
+  m_Shader: {fileID: -6465566751694194690, guid: 4d2e016d2c5ca424d96f77abfa81b270,
+    type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3003
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _SampleTexture2D_1cff94ae93a04e118f24d883344cdc6e_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 3915a8d1f62e4c1459490daedf3384b3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_344914575ce34f9aa67f9229d07fa9c1_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 14a631eb1c22faa4e972a4cab7acc82a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_47cae3ff00e74cbb9176ac639b929069_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 3915a8d1f62e4c1459490daedf3384b3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_856ceb4e7ba84e279939e53a94f7891d_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 2dc7ee040639c5c49ad780818e79d056, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_a827a0b7fbcb43c4b0d632ddabb9f759_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: be347237854e68a4182ae71de4f3f40e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_d04c713dadfb4cda97e725e84f6d2abb_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 14a631eb1c22faa4e972a4cab7acc82a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_e21ff310fc0e424ca74bc5daa2481a6f_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 14a631eb1c22faa4e972a4cab7acc82a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DecalMeshBiasType: 0
+    - _DecalMeshDepthBias: 0
+    - _DecalMeshViewBias: 0
+    - _DrawOrder: 0
+    - _Multiply: 0.88
+    - _Opacity: 1
+    - _QueueControl: 0
+    - _QueueOffset: 3
+    m_Colors: []
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &6124115207643854026
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10

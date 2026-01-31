@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-576543449190251826
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GolemMetal
+  m_Shader: {fileID: -6465566751694194690, guid: dfd04310fa57ade4881597312af565c2,
+    type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _SampleTexture2D_3cd0e43fa54844f69a50674cc2f02926_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 63506060087ba5f46a40f54014165bfe, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_8cc017046ab24ca49bdbf2817945aedc_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 0e50f8ce760c7bb4e8070ce50598d88e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_9dc5dd8d4afc482f8056f01a72301983_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 63506060087ba5f46a40f54014165bfe, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _HighlightPower: 500
+    - _Metallic: 0.356
+    - _Multiply: 5
+    - _NormalStrength: 3.71
+    - _Power: 3
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Rough: 0.415
+    m_Colors:
+    - _FresColor2: {r: 0.6901961, g: 0.6897138, b: 0.17254895, a: 0}
+    - _FresColorHighlight: {r: 1, g: 1, b: 1, a: 0}
+    - _FresnelColor: {r: 0.32395872, g: 0.6155837, b: 0.754717, a: 0}
+    - _GresColorHighlight2: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

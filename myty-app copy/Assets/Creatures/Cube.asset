@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Cube
+  m_EditorClassIdentifier: 
+  creatureId: cube
+  displayName: The Cube
+  icon: {fileID: 21300000, guid: ef8a9a76d2c3148ae84f6b2baf2b34c2, type: 3}
+  fullImage: {fileID: 21300000, guid: ef8a9a76d2c3148ae84f6b2baf2b34c2, type: 3}
+  model3D: {fileID: 1772760875963573115, guid: 6709fd5441eec4685b1d123ddc51e942, type: 3}
+  shortDescription: It is just a cube. Or is it?
+  fullDescription: "A simple cube is, at first glance, almost aggressively modest\u2014six
+    identical square faces joined edge to edge, forming a perfectly balanced solid
+    that seems to exist outside of drama or ornament. Each face meets its neighbors
+    at crisp, right angles, creating twelve straight edges and eight corners, all
+    indistinguishable in importance, all sharing the same quiet authority. No side
+    asks for more attention than another; turn it in your hand and nothing fundamentally
+    changes. It is symmetry made tangible."
+  mythology: "Long ago, before shapes had names, the world was unstable\u2014edges
+    bent, surfaces flowed, and nothing could agree on where it ended. The gods argued
+    constantly, because no form would stay as it was created.\n\nTo end the chaos,
+    a quiet god with no title took a piece of space and folded it in on itself, once,
+    twice, six times, until it could no longer shift. Where the folds met, the first
+    cube was born.\n\nThe cube did not shine. It did not move. But the moment it
+    existed, the world around it settled. Lines straightened. Corners learned to
+    meet. Space finally understood how to hold itself together.\n\nThe gods tried
+    to improve the cube\u2014round it, stretch it, decorate it\u2014but every change
+    weakened its calm. So they left it alone and instead copied it endlessly, stacking
+    cubes to build floors, walls, cities, and worlds.\n\nIt is said that every cube
+    still remembers that first act of containment. That is why boxes protect what
+    is placed inside them, dice decide fate fairly, and stones cut into cubes feel
+    heavier than they should.\n\nAnd when the universe threatens to dissolve back
+    into noise, it does not reach for light or fire\u2014it reaches for a cube, and
+    remembers how to stay still."
+  origin: Who knows?
+  rarity: 3

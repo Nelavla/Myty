@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Bludicka
+  m_EditorClassIdentifier: 
+  creatureId: bludicka
+  displayName: Wisp
+  icon: {fileID: 21300000, guid: d3de9ce31ff6e41cba0bfca0e73f0ad3, type: 3}
+  fullImage: {fileID: 21300000, guid: d3de9ce31ff6e41cba0bfca0e73f0ad3, type: 3}
+  model3D: {fileID: 2345204856542645249, guid: 9d48be20e3851bc4a944ce7682fcbef4, type: 3}
+  shortDescription: A flickering soul bound to the Czech wetlands. These "wandering
+    lights" appear as ghostly orbs or dancing flames, beckoning travelers to follow
+    them into the deep marshes. While some say they guard ancient treasures, most
+    who follow their glow are never seen again.
+  fullDescription: "The Bludi\u010Dka, known in English as Will-o'-the-Wisp, is a
+    mysterious luminous phenomenon deeply rooted in Czech folklore. These ethereal
+    lights appear as pale blue, green, or yellow flames hovering over marshes, bogs,
+    and wetlands, particularly on dark, misty nights.\n\nAccording to legend, Bludi\u010Dky
+    are the restless souls of the dead who cannot find peace. Some tales say they
+    are spirits of unbaptized children, others claim they are souls of dishonest
+    land surveyors who moved boundary markers in life and are now cursed to wander
+    the borders between worlds. Whatever their origin, they share a common purpose:
+    to lead travelers astray.\n\nThe lights dance and flicker, always staying just
+    out of reach. They seem to beckon, promising shelter or treasure, but those who
+    follow find themselves led deeper into treacherous swamps and quicksand. Many
+    who chase the Bludi\u010Dka are never seen again, swallowed by the wetlands they
+    were lured into. The wise know to ignore these ghostly flames and keep to the
+    safe path, no matter how inviting the light may seem."
+  mythology: "Bludi\u010Dky appear throughout Central European folklore under various
+    names. The Czech name comes from \"bloudit\" meaning to wander or stray, perfectly
+    capturing the creature's nature as a spirit that causes people to lose their
+    way.\n\nScientists explain the phenomenon as marsh gas (methane) spontaneously
+    igniting, but this rational explanation has done little to diminish the power
+    of the legend. For centuries, the Bludi\u010Dka served as a warning about the
+    very real dangers of wetlands, where a wrong step could mean death by drowning.\n\nIn
+    some regions, it was believed that carrying iron or turning your pockets inside
+    out could protect you from being led astray. Others said that if you spoke kindly
+    to the Bludi\u010Dka and asked for its blessing, it might guide you to hidden
+    treasure instead of doom."
+  origin: Czech folklore
+  rarity: 2

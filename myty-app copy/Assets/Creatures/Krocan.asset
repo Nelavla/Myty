@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Krocan
+  m_EditorClassIdentifier: 
+  creatureId: turkey
+  displayName: Fire Turkey
+  icon: {fileID: 21300000, guid: 8eeeaa69bbc304ea98aec91789486bdb, type: 3}
+  fullImage: {fileID: 21300000, guid: 8eeeaa69bbc304ea98aec91789486bdb, type: 3}
+  model3D: {fileID: 7131365871000681663, guid: 213b44e72113e2941bf440a0f4e3621a, type: 3}
+  shortDescription: A proud and peculiar magical bird said to guard the courtyards
+    of old Prague. Its distinctive gobbling call at dawn was believed to ward off
+    evil spirits and announce the safe passage of night into day.
+  fullDescription: 'The Krocan, or magical turkey, holds a curious place in Prague
+    folklore. Unlike ordinary farmyard birds, this creature was said to possess an
+    uncanny intelligence and a fierce protective instinct. Noble families kept Krocani
+    in their courtyards not for meat, but as living guardians against supernatural
+    threats.
+
+
+    According to legend, the Krocan''s gobbling call has power over
+    creatures of darkness. Its distinctive "kululu" cry at the first light of dawn
+    was believed to banish any lingering night spirits, ensuring the household''s
+    safety. Some tales claim that a Krocan''s feathers, when placed under a pillow,
+    could ward off nightmares and evil dreams.
+
+
+    The most famous Krocan was said
+    to live in the courtyard of an alchemist near Charles Bridge. This bird reportedly
+    understood human speech and would alert its master to the approach of enemies
+    or ill-intentioned visitors by raising a tremendous racket. When the alchemist
+    died under mysterious circumstances, the Krocan vanished, and some say its spirit
+    still wanders the Old Town, protecting Prague from unseen dangers.'
+  mythology: 'The turkey arrived in Europe from the Americas in the 16th century,
+    making it an exotic and somewhat mysterious bird to Czech people of that era.
+    Its unusual appearance and loud vocalizations quickly inspired folklore.
+
+
+    In
+    Czech tradition, birds have long been associated with the spirit world. Roosters
+    announce the dawn and drive away night creatures, and the Krocan inherited similar
+    protective symbolism. The bird''s impressive display - puffing up its feathers
+    and strutting proudly - was seen as a show of magical power.
+
+
+    While the
+    Krocan never achieved the fame of creatures like the Golem, it represents the
+    way Czech folklore absorbed new elements and wove them into existing traditions
+    of protection and household guardianship.'
+  origin: Prague urban folklore
+  rarity: 1

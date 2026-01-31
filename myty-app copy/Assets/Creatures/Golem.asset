@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Golem
+  m_EditorClassIdentifier: 
+  creatureId: golem
+  displayName: Golem
+  icon: {fileID: 21300000, guid: cf0a6ee4d87524e8b9cfe4ab60ba5143, type: 3}
+  fullImage: {fileID: 21300000, guid: cf0a6ee4d87524e8b9cfe4ab60ba5143, type: 3}
+  model3D: {fileID: 8992604510867723082, guid: 1543a5d832f2bb540bef38266e7f7fd7, type: 3}
+  shortDescription: A clay giant brought to life by Rabbi Loew in 16th century Prague
+    to protect the Jewish community from persecution. Animated by sacred Hebrew words,
+    this silent guardian patrolled the streets of the Jewish Quarter.
+  fullDescription: 'The Golem of Prague is perhaps the most famous creature in Czech
+    folklore. Created by the great Rabbi Judah Loew ben Bezalel around 1580, the
+    Golem was fashioned from clay taken from the banks of the Vltava River. Rabbi
+    Loew brought the creature to life by inscribing the Hebrew word "emet" (truth)
+    on its forehead and placing a "shem" (a tablet with sacred names) in its mouth.
+
+
+    Standing
+    over two meters tall, the Golem possessed immense strength but could not speak.
+    It served as a tireless protector, patrolling the Jewish ghetto at night and
+    defending its people against pogroms and blood libel accusations. The creature
+    obeyed Rabbi Loew completely, performing any task commanded of it.
+
+
+    According
+    to legend, the Golem grew more powerful and unpredictable over time. When it
+    began to pose a danger, Rabbi Loew deactivated it by erasing the first letter
+    of "emet," leaving "met" (death). The lifeless clay body was stored in the attic
+    of the Old New Synagogue, where some believe it remains to this day, waiting
+    to be awakened again in times of great need.'
+  mythology: 'The Golem legend draws from Jewish mystical traditions, particularly
+    Kabbalah, which describes the creation of artificial life through divine names.
+    The story became deeply intertwined with Prague identity, symbolizing protection
+    of the vulnerable and the power of faith.
+
+
+    Rabbi Loew himself was a historical
+    figure, a renowned Talmudic scholar and philosopher who served as chief rabbi
+    of Prague. While there is no historical evidence he created a Golem, the legend
+    grew around his reputation for wisdom and mystical knowledge.
+
+
+    The tale
+    has inspired countless works of literature, film, and art. It explores themes
+    of creation and responsibility, the boundaries between life and artifice, and
+    the dangers of power without wisdom. The Golem remains a powerful symbol of Prague
+    and Jewish heritage.'
+  origin: Jewish-Czech folklore
+  rarity: 3

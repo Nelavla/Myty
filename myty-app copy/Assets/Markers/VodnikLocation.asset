@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e630c904f0e94c22b2dd7d978bcd363, type: 3}
+  m_Name: VodnikLocation
+  m_EditorClassIdentifier: 
+  id: vodnik
+  displayName: Vltava
+  latitude: 50.085112
+  longitude: 14.408977
+  markerType: 0
+  creature: {fileID: 11400000, guid: cae11085e784d4a92811d8a57c6487c5, type: 2}
+  icon: {fileID: 21300000, guid: b44c8c9c13f49419c932b4cbcfe76f89, type: 3}
+  markerColor: {r: 0, g: 0.76234245, b: 1, a: 1}
+  shortDescription: 
+  fullDescription: "The Vltava, the longest river in the Czech Republic stretching
+    430.2 km, originates in the \u0160umava mountains at the confluence of the Tepl\xE1
+    and Studen\xE1 Vltava. Its name, derived from the Germanic Wilt-ahwa (meaning
+    \"Wild Water\")\nThe Vodn\xEDk might be hiding near the railing."

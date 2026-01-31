@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Hrkacka
+  m_EditorClassIdentifier: 
+  creatureId: hrkacka
+  displayName: "Hrka\u010Dka"
+  icon: {fileID: 21300000, guid: 557f3cc7d991b4eeb8b641f7246d61e4, type: 3}
+  fullImage: {fileID: 21300000, guid: 557f3cc7d991b4eeb8b641f7246d61e4, type: 3}
+  model3D: {fileID: 431236490796015751, guid: 6d6a772ad1a56454586fa3ff89fef5ed, type: 3}
+  shortDescription: A magical wooden rattle that comes alive during Holy Week. When
+    church bells fall silent from Maundy Thursday until Easter Saturday, these enchanted
+    instruments awaken to call the faithful to prayer with their clattering song.
+  fullDescription: 'The Hrkačka is a traditional Czech wooden rattle or clapper, but
+    in folklore it takes on a life of its own during the sacred days of Easter. These
+    hand-carved instruments, typically made from oak or beech wood, have been used
+    for centuries in Czech villages during Holy Week.
+
+
+    According to tradition, church
+    bells "fly to Rome" on Maundy Thursday and remain silent until Easter Saturday.
+    During these days, groups of boys walk through villages swinging their Hrkačky,
+    creating a distinctive rattling sound that replaces the bells'' call to prayer.
+    The louder and more energetic the rattling, the better the harvest would be.
+
+
+    But
+    old tales speak of Hrkačky that needed no human hand to make their sound. These
+    enchanted rattles were said to clatter on their own when evil spirits approached,
+    warning households of supernatural danger. Some families kept a blessed Hrkačka
+    by their door year-round as protection against dark forces, believing the sacred
+    sound could drive away demons and witches.'
+  mythology: 'The Hrkačka tradition blends Christian Easter observances with older
+    pagan spring rituals. The loud noise was believed to drive away winter, wake the
+    earth from its slumber, and frighten off evil spirits that roamed freely during
+    the liminal time between Christ''s death and resurrection.
+
+
+    In many villages, the
+    boys who carried Hrkačky would go door to door on Easter Saturday, rattling their
+    instruments and singing traditional songs. In return, they received eggs, sweets,
+    or small coins. This tradition, called "rattling" or "hrkání," continues in some
+    Czech communities today.
+
+
+    The craft of making Hrkačky has been passed down through
+    generations, with each region developing its own distinctive style. Some are simple
+    clappers, while others are elaborate rotating rattles that produce a continuous
+    clatter when swung in circles.'
+  origin: Czech Easter tradition
+  rarity: 1

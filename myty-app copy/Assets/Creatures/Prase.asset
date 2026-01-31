@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e81ac5162b6497da6ecce2e03be414, type: 3}
+  m_Name: Prase
+  m_EditorClassIdentifier: 
+  creatureId: pig
+  displayName: Golden Pig
+  icon: {fileID: 21300000, guid: 403378afd73754da1a44ad5512eb8621, type: 3}
+  fullImage: {fileID: 21300000, guid: 403378afd73754da1a44ad5512eb8621, type: 3}
+  model3D: {fileID: 6867121335414361998, guid: 5d81a872d8ada1f4aaf174efe50dfeb0, type: 3}
+  shortDescription: A magical golden piglet that appears to those who fast on Christmas
+    Eve. This shimmering creature brings good fortune and prosperity for the coming
+    year to all who catch a glimpse of its radiant form.
+  fullDescription: "The Zlat\xE9 Pras\xE1tko, or Golden Pig, is one of the most beloved
+    creatures in Czech Christmas folklore. According to tradition, this magical piglet
+    appears on Christmas Eve to those who have fasted throughout the day, eating
+    nothing until the evening feast.\n\nThe Golden Pig is described as a small, luminous
+    piglet made entirely of shimmering gold. It appears suddenly, often running across
+    a wall or dancing in the corner of one's vision, bringing with it a blessing
+    of prosperity and good fortune for the entire coming year. Children are especially
+    eager to spot the creature, and many Czech families maintain the fasting tradition
+    specifically so their little ones might glimpse this magical being.\n\nThose
+    lucky enough to see the Golden Pig are said to receive not just material wealth,
+    but also health, happiness, and protection from misfortune. The creature cannot
+    be caught or touched - it exists only for that brief, magical moment when the
+    veil between the mundane and miraculous grows thin on the holiest night of the
+    year."
+  mythology: 'The Golden Pig tradition likely has roots in pre-Christian winter solstice
+    celebrations, where pigs were associated with fertility, abundance, and the sun.
+    The golden color connects the creature to solar symbolism, representing the return
+    of light during the darkest time of year.
+
+
+    In Czech culture, the pig has
+    long been a symbol of good luck and prosperity. Pig-shaped ornaments and decorations
+    are common during the Christmas season, and pork is traditionally served as part
+    of the Christmas Eve dinner in many households.
+
+
+    The fasting requirement
+    adds a spiritual dimension to the tradition, teaching children patience and self-discipline
+    while also building anticipation for the evening celebration. Whether or not
+    the Golden Pig truly appears, the tradition creates a sense of magic and wonder
+    that has enchanted Czech children for generations.'
+  origin: Czech Christmas folklore
+  rarity: 3

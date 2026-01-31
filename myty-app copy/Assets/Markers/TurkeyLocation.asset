@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e630c904f0e94c22b2dd7d978bcd363, type: 3}
+  m_Name: TurkeyLocation
+  m_EditorClassIdentifier: 
+  id: turkey
+  displayName: Sitting Girl Statue
+  latitude: 50.083639
+  longitude: 14.407539
+  markerType: 0
+  creature: {fileID: 11400000, guid: 6b425d9c13937472dad706585588915e, type: 2}
+  icon: {fileID: 21300000, guid: b44c8c9c13f49419c932b4cbcfe76f89, type: 3}
+  markerColor: {r: 1, g: 0.7170844, b: 0, a: 1}
+  shortDescription: 
+  fullDescription: "The Sed\xEDc\xED d\xEDvka (Sitting Girl), also affectionately
+    known as Jarmila, is a sandstone sculpture located in Kampa Park on the Mal\xE1
+    Strana side of the Vltava. Created by academic sculptor Jan H\xE1na between 1958
+    and 1965, the piece depicts a slender nude figure resting on a stone, standing
+    approximately 160 cm tall on a low rectangular pedestal. Though created earlier,
+    the statue has been a permanent fixture of the Kampa landscape since 1977.\nThe
+    Fire turkey might be hiding next to the statue.\n"

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b8abb8e39a4546ef8d254a40b1e28a2, type: 3}
+  m_Name: CreatureDatabase
+  m_EditorClassIdentifier: 
+  creatures:
+  - {fileID: 11400000, guid: 9158c594b52804c3d98a3aa585bc7114, type: 2}
+  - {fileID: 11400000, guid: c2cad3902899744a19872d63d42a9a50, type: 2}
+  - {fileID: 11400000, guid: e939eb4ac6e79473a815a43f31dee7d1, type: 2}
+  - {fileID: 11400000, guid: 6b425d9c13937472dad706585588915e, type: 2}
+  - {fileID: 11400000, guid: d0de4512bf4374acd94d868bb5518ce3, type: 2}
+  - {fileID: 11400000, guid: cae11085e784d4a92811d8a57c6487c5, type: 2}
